@@ -1,15 +1,15 @@
-# LAB 16 - Gestion des Services en tâche de fond : Foreground Service et Bound Service
+# LAB 16 -  Foreground Service et Bound Service
 **Cours :** Programmation Mobile : Android avec Java  
 **Étudiant :** Hajar Chaira
 
 ---
 
-## 1. Objectif pédagogique
+## 1. Objectif 
 L'objectif de ce laboratoire est de maîtriser la gestion des tâches en arrière-plan sous Android par le biais des services. L'application développée met en œuvre un chronomètre persistant. Elle s'appuie sur deux concepts fondamentaux : un **Foreground Service** (service de premier plan lié à une notification système persistante pour éviter sa destruction par le système) et un **Bound Service** (service connecté permettant une communication bidirectionnelle avec l'activité principale pour synchroniser l'affichage graphique en temps réel).
 
 ---
 
-## 2. Aperçu visuel du projet et Démonstration
+## 2. Démonstration
 
 ### Captures d'écran de l'exécution du projet
 
@@ -23,8 +23,8 @@ L'objectif de ce laboratoire est de maîtriser la gestion des tâches en arrièr
 ## 3. Démonstration Vidéo
 La vidéo ci-dessous illustre le fonctionnement global de l'application : l'activation du chronomètre, l'affichage instantané de la notification système correspondante, la persistance du décompte de temps lorsque l'application est placée en arrière-plan, et l'arrêt complet libérant les ressources système.
 
-<video src="img-lab16-dev/video.mp4" controls="controls" style="max-width: 100%;">
-</video>
+[<video src="img-lab16-dev/video.mp4" controls="controls" style="max-width: 100%;">
+</video>](https://github.com/user-attachments/assets/f67bde2e-9eda-41c0-8526-d8e668edadb0)
 
 ---
 
@@ -44,10 +44,3 @@ La classe de contrôle implémente l'interface de connexion de service pour s'as
 
 ---
 
-## 5. Compétences acquises
-* **Maîtrise du cycle de vie des Services :** Différenciation et mise en œuvre conjointe des services démarrés (Started) et connectés (Bound) sous Android.
-* **Sécurisation et conformité système :** Intégration des permissions requises pour les services de premier plan et les notifications persistantes.
-* **Synchronisation asynchrone :** Communication inter-composants et rafraîchissement d'interface graphique synchronisé via des mécanismes de communication non-bloquants.
-
----
-**Rapport de TP - 2026**
